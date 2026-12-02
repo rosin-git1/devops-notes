@@ -1,14 +1,17 @@
+
 # Git Commands Notes
 
-1. git config - Sets username and email.
-2. git init - Creates a new repository.
-3. git clone - Copies a remote repository.
-4. git status - Shows file status.
-5. git add - Adds files to staging.
-6. git commit - Saves changes locally.
-7. git log - Shows commit history.
-8. git diff - Shows file differences.
-9. git restore - Discards file changes.
-10. git reset - Moves to an earlier commit.
-11. git remote -v - Shows remote URL.
-12. git push - Uploads commits to GitHub.
+| Command | What it does | Example | What I observed |
+|---|---|---|---|
+| git config | Sets username and email | git config --global user.name "Rosin" | Username configured |
+| git init | Creates a repository | git init | Repository created |
+| git clone | Copies remote repository | git clone URL | Repository copied |
+| git status | Shows file status | git status | Shows file status |
+| git add | Adds files to staging | git add file.txt | File staged |
+| git commit | Saves changes locally | git commit -m "Update" | Commit created |
+| git log | Shows commit history | git log --oneline | Shows commit history |
+| git diff | Shows file differences | git diff | Shows changes |
+| git restore | Discards file changes | git restore file.txt | Changes discarded |
+| git reset | Moves to an earlier commit | git reset --soft HEAD~1 | Commit undone |
+| git remote -v | Shows remote URL | git remote -v | Shows GitHub URL |
+| git push | Uploads commits | git push origin main | Changes uploaded |
